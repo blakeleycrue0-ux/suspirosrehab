@@ -6,3 +6,4 @@ referencia/
 *.pdf
 .DS_Store
 .env
+.netlify
