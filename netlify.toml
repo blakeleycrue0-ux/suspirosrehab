@@ -1,0 +1,9 @@
+[build]
+  command = "npm run build"
+  publish = "dist"
+
+[build.environment]
+  NODE_VERSION = "22"
+  # Cuando haya dominio oficial, definir en Netlify (Site configuration > Environment variables):
+  #   SITE_URL = https://tu-dominio.es   (activa indexación, canónicas y sitemap)
+  #   GA_ID    = G-XXXXXXXXXX            (activa Analytics solo tras consentimiento)

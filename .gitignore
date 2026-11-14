@@ -1,0 +1,8 @@
+node_modules/
+dist/
+privado/
+referencia/
+*.zip
+*.pdf
+.DS_Store
+.env
