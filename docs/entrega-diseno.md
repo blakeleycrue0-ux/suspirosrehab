@@ -21,10 +21,10 @@ Pendiente: Aviso legal (`/aviso-legal/`).
 
 Capturas en `docs/diseno/`: `portada-escritorio.jpg`, `portada-movil.jpg`, `tratamientos-escritorio.jpg`, `tratamientos-movil.jpg`.
 
-- **Cabecera:** logo y nombre a la izquierda, menú y botón «Contacto» a la derecha. En móvil, nombre, «Contacto» y «Menú».
+- **Cabecera:** nombre a la izquierda; a la derecha, botón «Contacto» (redondeado) y botón «Menú» con icono. Sobre la portada es transparente y pasa a blanca al bajar. El menú abre una pantalla completa azul noche con enlaces grandes. En el resto de páginas es blanca y fija.
 - **Portada:** cinco mensajes a pantalla completa, cada uno con su fotografía, centrados y con animación de aparición (título y frase entran en secuencia y la foto se acerca despacio). Avanzan solos cada 8 segundos y se pasan a mano (deslizando en móvil; flechas del teclado o flechas discretas en ordenador). Sin botones, sin puntos y sin barra de controles. Con «reducir movimiento» activado no hay animación ni avance automático. «Apertura prevista para verano de 2027» queda fija abajo.
 - **Mensajes:** «Recuperación de adicciones en Mallorca», «No es tu culpa», «Pedir ayuda es un primer paso», «No tienes que poder solo» y «Un plan hecho a tu medida».
-- **Debajo:** la información empieza justo después: qué es el centro, «Antes de nada» (no es tu culpa, pedir ayuda no es debilidad, no hay un único camino), qué tratamos, programa, así empieza, familias y la casa.
+- **Debajo:** poco texto y bloques visuales que aparecen al hacer scroll: frase de presentación, «Antes de nada» (tres ideas de una línea), banda con la casa, dos bloques grandes (alcohol y otras drogas), cuatro celdas del programa, cuatro pasos para empezar y banda para familias.
 
 ## 3. Sistema básico
 

@@ -76,7 +76,8 @@ function layout({ meta, body, logo }) {
   const noindex = !SITE_URL || meta.noindex === 'true';
   const title = meta.title;
   const ogImage = (SITE_URL || '') + '/img/compartir.jpg';
-  const nav = NAV.map(([id, href, label]) => `<li><a href="${href}"${meta.nav === id ? ' aria-current="page"' : ''}>${label}</a></li>`).join('');
+  const panel = [['inicio', '/', 'Inicio'], ...NAV, ['contacto', '/contacto/', 'Contacto']];
+  const nav = panel.map(([id, href, label]) => `<li><a href="${href}"${meta.nav === id ? ' aria-current="page"' : ''}>${label}</a></li>`).join('');
   const brand = `<a class="marca" href="/" aria-label="Suspiros Rehab, ir al inicio">${logo ? `<img class="marca-logo" src="${logo}" alt="" width="40" height="40">` : ''}<span class="marca-nombre">Suspiros Rehab</span></a>`;
   const footNav = NAV.map(([, href, label]) => `<li><a href="${href}">${label}</a></li>`).join('');
   const ga = GA_ID ? ` data-ga="${GA_ID}"` : '';
@@ -106,15 +107,15 @@ ${url ? `<meta property="og:url" content="${url}">` : ''}
 <link rel="stylesheet" href="/styles.css">
 <script src="/js-flag.js"></script>
 </head>
-<body>
+<body${meta.inicio === 'true' ? ' class="inicio"' : ''}>
 <a class="saltar" href="#contenido">Saltar al contenido</a>
 <header class="cabecera">
 <div class="cabecera-in">
 ${brand}
 <a class="cabecera-contacto" href="/contacto/">Contacto</a>
-<button class="menu-boton" type="button" aria-expanded="false" aria-controls="nav-principal">Menú</button>
-<nav class="nav-principal" id="nav-principal" aria-label="Principal"><ul>${nav}</ul></nav>
+<button class="menu-boton" type="button" aria-expanded="false" aria-controls="nav-principal"><span class="menu-texto">Menú</span><span class="menu-icono" aria-hidden="true"></span></button>
 </div>
+<nav class="nav-principal" id="nav-principal" aria-label="Principal"><ul>${nav}</ul><p class="nav-fecha">Apertura prevista para verano de 2027</p></nav>
 </header>
 <main id="contenido">
 ${body}
