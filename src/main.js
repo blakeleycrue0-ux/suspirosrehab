@@ -20,10 +20,8 @@
   var hero = document.querySelector('.hero');
   if (hero) {
     var slides = [].slice.call(hero.querySelectorAll('.slide'));
-    var puntos = [].slice.call(hero.querySelectorAll('.puntos button'));
-    var pausa = hero.querySelector('[data-pausa]');
     var lista = hero.querySelector('.slides');
-    var actual = 0, timer = null, pausado = false, encima = false;
+    var actual = 0, timer = null, encima = false;
     var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
     var ir = function (n) {
       actual = (n + slides.length) % slides.length;
@@ -33,23 +31,22 @@
         s.setAttribute('aria-hidden', on ? 'false' : 'true');
         [].forEach.call(s.querySelectorAll('a'), function (a) { a.tabIndex = on ? 0 : -1; });
       });
-      puntos.forEach(function (b, i) { b.setAttribute('aria-current', i === actual ? 'true' : 'false'); });
     };
     var parar = function () { if (timer) { clearInterval(timer); timer = null; } };
     var arrancar = function () {
       parar();
-      if (!pausado && !encima && !reduce) timer = setInterval(function () { ir(actual + 1); }, 8000);
+      if (!encima && !reduce) timer = setInterval(function () { ir(actual + 1); }, 8000);
       if (lista) lista.setAttribute('aria-live', timer ? 'off' : 'polite');
     };
-    var fijarPausa = function (v) {
-      pausado = v;
-      if (pausa) { pausa.textContent = v ? 'Reanudar' : 'Pausar'; pausa.setAttribute('aria-pressed', String(v)); }
-      arrancar();
-    };
-    hero.querySelector('[data-ant]').addEventListener('click', function () { ir(actual - 1); arrancar(); });
-    hero.querySelector('[data-sig]').addEventListener('click', function () { ir(actual + 1); arrancar(); });
-    puntos.forEach(function (b, i) { b.addEventListener('click', function () { ir(i); arrancar(); }); });
-    if (pausa) pausa.addEventListener('click', function () { fijarPausa(!pausado); });
+    document.addEventListener('keydown', function (e) {
+      var t = e.target && e.target.tagName;
+      if (t === 'INPUT' || t === 'TEXTAREA') return;
+      if (e.key === 'ArrowRight') { ir(actual + 1); arrancar(); }
+      else if (e.key === 'ArrowLeft') { ir(actual - 1); arrancar(); }
+    });
+    var fa = hero.querySelector('[data-ant]'), fs = hero.querySelector('[data-sig]');
+    if (fa) fa.addEventListener('click', function () { ir(actual - 1); arrancar(); });
+    if (fs) fs.addEventListener('click', function () { ir(actual + 1); arrancar(); });
     hero.addEventListener('mouseenter', function () { encima = true; arrancar(); });
     hero.addEventListener('mouseleave', function () { encima = false; arrancar(); });
     hero.addEventListener('focusin', function () { encima = true; arrancar(); });
@@ -63,7 +60,7 @@
     }, { passive: true });
     document.addEventListener('visibilitychange', function () { if (document.hidden) parar(); else arrancar(); });
     ir(0);
-    if (reduce) fijarPausa(true); else arrancar();
+    arrancar();
   }
 
   var tag = document.currentScript;

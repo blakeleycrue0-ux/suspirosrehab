@@ -5,7 +5,7 @@ Resumen de la web tal como está construida y de lo que falta confirmar. No cont
 ## 1. Mapa de la web
 
 ```
-Inicio (/)                         portada con 4 mensajes · antes de nada · qué tratamos · programa · así empieza · familias · la casa
+Inicio (/)                         portada con 5 mensajes · antes de nada · qué tratamos · programa · así empieza · familias · la casa
 ├── Qué tratamos (/que-tratamos/)
 ├── El programa (/el-programa/)    plan individual (proceso en pasos) · un día · 12 pasos · vuelta a casa
 ├── Para familias (/para-familias/)
@@ -22,8 +22,8 @@ Pendiente: Aviso legal (`/aviso-legal/`).
 Capturas en `docs/diseno/`: `portada-escritorio.jpg`, `portada-movil.jpg`, `tratamientos-escritorio.jpg`, `tratamientos-movil.jpg`.
 
 - **Cabecera:** logo y nombre a la izquierda, menú y botón «Contacto» a la derecha. En móvil, nombre, «Contacto» y «Menú».
-- **Portada:** mensajes a pantalla completa sobre fotos reales de la casa. Avanzan solos cada 8 segundos, se pasan a mano (flechas, puntos o deslizando) y se pueden pausar. Con «reducir movimiento» activado en el dispositivo no avanzan solos. «Apertura prevista para verano de 2027» queda fija en los cuatro.
-- **Mensajes:** «Recuperación de adicciones en Mallorca», «No es tu culpa», «Pedir ayuda es un primer paso» y «Un plan hecho a tu medida».
+- **Portada:** cinco mensajes a pantalla completa, cada uno con su fotografía, centrados y con animación de aparición (título y frase entran en secuencia y la foto se acerca despacio). Avanzan solos cada 8 segundos y se pasan a mano (deslizando en móvil; flechas del teclado o flechas discretas en ordenador). Sin botones, sin puntos y sin barra de controles. Con «reducir movimiento» activado no hay animación ni avance automático. «Apertura prevista para verano de 2027» queda fija abajo.
+- **Mensajes:** «Recuperación de adicciones en Mallorca», «No es tu culpa», «Pedir ayuda es un primer paso», «No tienes que poder solo» y «Un plan hecho a tu medida».
 - **Debajo:** la información empieza justo después: qué es el centro, «Antes de nada» (no es tu culpa, pedir ayuda no es debilidad, no hay un único camino), qué tratamos, programa, así empieza, familias y la casa.
 
 ## 3. Sistema básico
@@ -46,13 +46,13 @@ Sin degradados. La capa oscura sobre las fotos es un color plano.
 
 **Bloques y tarjetas**: no se usan tarjetas con sombra ni iconos. La estructura la dan columnas separadas por líneas finas y fondos que alternan por sección.
 
-**Espacio**: 3,5 a 6,5 rem entre secciones. La única animación es el cambio suave entre mensajes de la portada.
+**Espacio**: 3,5 a 6,5 rem entre secciones. Las únicas animaciones son las de la portada (aparición del texto, zoom lento de la foto y fundido entre mensajes).
 
 ## 4. Qué se ha tomado de la referencia de Despierta
 
 Adoptado como estilo: mensajes cortos a pantalla completa que avanzan solos y a mano, información que empieza justo debajo de la portada, contacto arriba, bloques de color por sección.
 
-No adoptado: textos, imágenes, fotos de Pexels, WhatsApp, formulario, teléfono, mayúsculas, iconos y frases como «Hay salida». No hay material de terceros en el repositorio.
+No adoptado: textos, imágenes, WhatsApp, formulario, teléfono, mayúsculas, iconos y frases como «Hay salida». No hay material de terceros en el repositorio.
 
 ## 5. Textos y datos a confirmar antes de publicar
 
@@ -74,6 +74,7 @@ No he podido leer suspirosrehab.com: el acceso a ese dominio está bloqueado des
 11. [PENDIENTE: confirmar la rutina diaria (horas), las actividades de fin de semana y la mención de la Oración de la Serenidad].
 12. [PENDIENTE: confirmar la frase «una casa sin alcohol»].
 13. [PENDIENTE: confirmar los mensajes «No es tu culpa» y «No es una cuestión de voluntad ni de carácter» con el equipo clínico].
-14. [PENDIENTE: confirmar que el centro puede publicar las fotos].
+14. [PENDIENTE: confirmar que el centro puede publicar las fotos de la casa].
+15. [PENDIENTE: guardar enlace de origen y licencia de cada foto de Pexels de la portada (grupo, campo, atardecer, manos, salto); las aportó el cliente con licencia]. «No tienes que poder solo» es un texto nuevo: [PENDIENTE: confirmar con el equipo].
 
 **Fuera de esta fase**: formulario, mapa, dirección, nombres de personal, testimonios y blog.

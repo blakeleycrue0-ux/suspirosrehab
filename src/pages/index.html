@@ -5,50 +5,45 @@ file: index.html
 ---
 <section class="hero" aria-roledescription="carrusel" aria-label="Mensajes principales">
   <div class="slides">
-    <div class="slide activa" role="group" aria-roledescription="diapositiva" aria-label="1 de 4">
-      <div class="slide-foto">{{img name="patio" alt="Fachada color arena de la casa al fondo de un patio empedrado, con jacarandás en flor y dos tumbonas de piedra en primer plano." sizes="100vw" eager}}</div>
+    <div class="slide activa" role="group" aria-roledescription="diapositiva" aria-label="1 de 5">
+      <div class="slide-foto pos-grupo">{{img name="grupo" alt="Personas de espaldas, de pie y juntas al borde de un acantilado, mirando el mar." sizes="100vw" eager}}</div>
       <div class="slide-texto">
         <h1 class="slide-titulo">Recuperación de adicciones en Mallorca</h1>
         <p class="slide-frase">Un centro residencial para recuperarte del alcohol y de otras drogas, con acompañamiento individual y una rutina que te sostiene.</p>
-        <div class="acciones"><a class="boton" href="/el-programa/">Conocer el programa</a><a class="enlace" href="/para-familias/">Información para familias</a></div>
       </div>
     </div>
-    <div class="slide" role="group" aria-roledescription="diapositiva" aria-label="2 de 4">
-      <div class="slide-foto">{{img name="arboles" alt="Patio de tierra con macetas y árboles frondosos, una escalera metálica a la derecha y tumbonas de piedra al fondo." sizes="100vw"}}</div>
+    <div class="slide" role="group" aria-roledescription="diapositiva" aria-label="2 de 5">
+      <div class="slide-foto pos-campo">{{img name="campo" alt="Una joven con los brazos en alto en un campo de trigo, bajo un cielo claro." sizes="100vw"}}</div>
       <div class="slide-texto">
         <p class="slide-titulo">No es tu culpa</p>
         <p class="slide-frase">La adicción es una condición compleja, con causas psicológicas, sociales y biológicas. No es una cuestión de voluntad ni de carácter.</p>
-        <div class="acciones"><a class="boton" href="/que-tratamos/">Qué adicciones abordamos</a></div>
       </div>
     </div>
-    <div class="slide" role="group" aria-roledescription="diapositiva" aria-label="3 de 4">
-      <div class="slide-foto">{{img name="terraza" alt="Terraza de baldosas de barro con sofás blancos de exterior, macetas grandes y bambú; al fondo, edificios vecinos y un cielo azul." sizes="100vw"}}</div>
+    <div class="slide" role="group" aria-roledescription="diapositiva" aria-label="3 de 5">
+      <div class="slide-foto pos-atardecer">{{img name="atardecer" alt="Silueta de una persona con los brazos en alto contra un cielo al atardecer." sizes="100vw"}}</div>
       <div class="slide-texto">
         <p class="slide-titulo">Pedir ayuda es un primer paso</p>
         <p class="slide-frase">No hace falta tener todas las respuestas. Si te preocupa alguien cercano, empieza por aquí.</p>
-        <div class="acciones"><a class="boton" href="/para-familias/">Información para familias</a></div>
       </div>
     </div>
-    <div class="slide" role="group" aria-roledescription="diapositiva" aria-label="4 de 4">
-      <div class="slide-foto">{{img name="mesa" alt="Mesa blanca con sillas en un rincón del patio, bajo árboles de hojas finas, con la casa al fondo." sizes="100vw"}}</div>
+    <div class="slide" role="group" aria-roledescription="diapositiva" aria-label="4 de 5">
+      <div class="slide-foto pos-manos">{{img name="manos" alt="Manos que se tocan con los dedos extendidos contra un cielo azul." sizes="100vw"}}</div>
+      <div class="slide-texto">
+        <p class="slide-titulo">No tienes que poder solo</p>
+        <p class="slide-frase">Aquí vas a estar acompañado por un equipo y por personas que conocen lo que estás viviendo.</p>
+      </div>
+    </div>
+    <div class="slide" role="group" aria-roledescription="diapositiva" aria-label="5 de 5">
+      <div class="slide-foto pos-salto">{{img name="salto" alt="Tres siluetas saltando juntas contra un cielo claro." sizes="100vw"}}</div>
       <div class="slide-texto">
         <p class="slide-titulo">Un plan hecho a tu medida</p>
         <p class="slide-frase">Una valoración individual, grupos de apoyo y un día con estructura. Así será el programa.</p>
-        <div class="acciones"><a class="boton" href="/el-programa/">Cómo será el programa</a></div>
       </div>
     </div>
   </div>
-  <div class="hero-pie">
-    <div class="hero-pie-in">
-      <p class="hero-fecha">Apertura prevista para verano de 2027</p>
-      <div class="hero-controles" role="group" aria-label="Controles del carrusel">
-        <button type="button" data-ant aria-label="Mensaje anterior">&lsaquo;</button>
-        <span class="puntos"><button type="button" aria-label="Ir al mensaje 1" aria-current="true"></button><button type="button" aria-label="Ir al mensaje 2" aria-current="false"></button><button type="button" aria-label="Ir al mensaje 3" aria-current="false"></button><button type="button" aria-label="Ir al mensaje 4" aria-current="false"></button></span>
-        <button type="button" data-sig aria-label="Mensaje siguiente">&rsaquo;</button>
-        <button type="button" data-pausa aria-pressed="false">Pausar</button>
-      </div>
-    </div>
-  </div>
+  <button type="button" class="flecha ant" data-ant aria-label="Mensaje anterior">&lsaquo;</button>
+  <button type="button" class="flecha sig" data-sig aria-label="Mensaje siguiente">&rsaquo;</button>
+  <p class="hero-fecha">Apertura prevista para verano de 2027</p>
 </section>
 
 <section class="seccion" aria-labelledby="que-es">
