@@ -17,29 +17,26 @@ Inicio (/)                         portada con 5 mensajes · antes de nada · qu
 
 Pendiente: Aviso legal (`/aviso-legal/`).
 
-## 2. Diseño (Mediterráneo premium / editorial)
+## 2. Diseño (editorial, mediterráneo)
 
-Capturas en `docs/diseno/`.
-
-- **Cabecera:** fondo blanco, logo a la izquierda, navegación centrada con subrayado fino turquesa al pasar el cursor y botón «Contacto» con línea a la derecha. Al bajar se compacta y aparece una línea fina. En móvil: logo y menú hamburguesa; el menú se despliega en marfil con el botón de contacto dentro.
-- **Portada, carrusel de imágenes con mensajes:** se conserva tal cual (cinco fotos, cinco mensajes, aparición del texto, avance automático y manual). Solo se ha ajustado su altura porque la cabecera ya no se superpone. Por eso mantiene su tipografía original.
-- **Debajo, composiciones distintas:** presentación editorial con etiqueta; «Antes de nada» como lista con titulares en cursiva; la casa con dos fotos superpuestas; sección partida foto/verde profundo para qué tratamos; programa en lista con foto vertical; pasos de inicio como línea de tiempo; familias en sección partida inversa; pie en marfil.
-- **Páginas interiores:** mismas estructura y textos, con la nueva tipografía, números en cursiva y líneas finas.
+- **Cabecera:** logo a la izquierda y enlaces a la derecha, con «Contacto» subrayado como única llamada. Sin bordes ni botones. Transparente sobre el carrusel y blanca cálida al bajar y en el resto de páginas. En móvil, «Menú» desplegable con enlaces grandes en serif.
+- **Carrusel de imágenes con mensajes:** intacto (marcado, estilos y comportamiento).
+- **Composiciones:** frase grande con texto desplazado; «Antes de nada» con tres afirmaciones escalonadas en cursiva; la casa con foto a todo el ancho y panel que la corta, más una foto pequeña que sobresale; qué tratamos con foto que sangra a la derecha sobre verde profundo; programa con foto vertical y lista desplazada; pasos de inicio en escalera tipográfica sobre fondo bruma turquesa; familias con foto que sangra a la izquierda; pie en verde profundo.
+- **Páginas interiores:** mismos textos y estructura, con títulos grandes en serif, sin líneas ni etiquetas.
 
 ## 3. Sistema básico
 
-| Uso | Nombre | Valor |
-|---|---|---|
-| Fondo dominante | Blanco | `#FFFFFF` |
-| Fondo secundario | Marfil | `#F5F3EC` |
-| Detalles, líneas, puntos | Verde turquesa | `#79AAA4` |
-| Detalles y números | Verde salvia | `#879477` |
-| Texto, botones, secciones oscuras | Verde profundo | `#244642` |
-| Gris cálido | Gris cálido | `#777A73` (texto secundario en `#5C6059` para cumplir contraste) |
+| Uso | Valor |
+|---|---|
+| Blanco cálido (fondo) | `#F6F3EC` |
+| Blanco | `#FFFFFF` |
+| Verde turquesa (subrayados) | `#79AAA4` |
+| Bruma turquesa (fondo suave) | `#D7E4E0` |
+| Verde salvia (números) | `#879477` |
+| Verde profundo (texto y bloques) | `#244642` |
+| Texto secundario | `#5C6059` |
 
-**Tipografía:** Cormorant Garamond para titulares y DM Sans para texto, navegación y botones (autoalojadas). Botones con esquinas de 2 px, sin sombras ni degradados.
-
-**Movimiento:** transiciones suaves, subrayados en hover y aparición sutil al hacer scroll. Se desactiva con «reducir movimiento».
+Cormorant Garamond en titulares y DM Sans en texto. Sin tarjetas, sin sombras, sin degradados, sin líneas divisorias.
 
 ## 4. Qué se ha tomado de la referencia de Despierta
 
