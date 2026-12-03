@@ -3,15 +3,10 @@
   var cab = document.querySelector('.cabecera');
   var boton = document.querySelector('.menu-boton');
   var nav = document.getElementById('nav-principal');
-  var cuerpo = document.body;
   var abrir = function (v) {
     if (!boton || !nav) return;
     nav.classList.toggle('abierto', v);
-    cuerpo.classList.toggle('menu-abierto', v);
-    if (cab) cab.classList.toggle('cab-menu', v);
     boton.setAttribute('aria-expanded', String(v));
-    var t = boton.querySelector('.menu-texto');
-    if (t) t.textContent = v ? 'Cerrar' : 'Menú';
   };
   if (boton && nav) {
     boton.addEventListener('click', function () { abrir(!nav.classList.contains('abierto')); });
@@ -20,7 +15,7 @@
       if (e.key === 'Escape' && nav.classList.contains('abierto')) { abrir(false); boton.focus(); }
     });
   }
-  // Cabecera: transparente sobre la portada y sólida al bajar
+  // Cabecera: más compacta y con línea fina al bajar
   var marcarScroll = function () { if (cab) cab.classList.toggle('cab-scroll', window.scrollY > 30); };
   marcarScroll();
   window.addEventListener('scroll', marcarScroll, { passive: true });

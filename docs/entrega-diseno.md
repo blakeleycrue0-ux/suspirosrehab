@@ -17,36 +17,29 @@ Inicio (/)                         portada con 5 mensajes · antes de nada · qu
 
 Pendiente: Aviso legal (`/aviso-legal/`).
 
-## 2. Diseño de portada y de tratamientos
+## 2. Diseño (Mediterráneo premium / editorial)
 
-Capturas en `docs/diseno/`: `portada-escritorio.jpg`, `portada-movil.jpg`, `tratamientos-escritorio.jpg`, `tratamientos-movil.jpg`.
+Capturas en `docs/diseno/`.
 
-- **Cabecera:** nombre a la izquierda; a la derecha, botón «Contacto» (redondeado) y botón «Menú» con icono. Sobre la portada es transparente y pasa a blanca al bajar. El menú abre una pantalla completa azul noche con enlaces grandes. En el resto de páginas es blanca y fija.
-- **Portada:** cinco mensajes a pantalla completa, cada uno con su fotografía, centrados y con animación de aparición (título y frase entran en secuencia y la foto se acerca despacio). Avanzan solos cada 8 segundos y se pasan a mano (deslizando en móvil; flechas del teclado o flechas discretas en ordenador). Sin botones, sin puntos y sin barra de controles. Con «reducir movimiento» activado no hay animación ni avance automático. «Apertura prevista para verano de 2027» queda fija abajo.
-- **Mensajes:** «Recuperación de adicciones en Mallorca», «No es tu culpa», «Pedir ayuda es un primer paso», «No tienes que poder solo» y «Un plan hecho a tu medida».
-- **Debajo:** poco texto y bloques visuales que aparecen al hacer scroll: frase de presentación, «Antes de nada» (tres ideas de una línea), banda con la casa, dos bloques grandes (alcohol y otras drogas), cuatro celdas del programa, cuatro pasos para empezar y banda para familias.
+- **Cabecera:** fondo blanco, logo a la izquierda, navegación centrada con subrayado fino turquesa al pasar el cursor y botón «Contacto» con línea a la derecha. Al bajar se compacta y aparece una línea fina. En móvil: logo y menú hamburguesa; el menú se despliega en marfil con el botón de contacto dentro.
+- **Portada, carrusel de imágenes con mensajes:** se conserva tal cual (cinco fotos, cinco mensajes, aparición del texto, avance automático y manual). Solo se ha ajustado su altura porque la cabecera ya no se superpone. Por eso mantiene su tipografía original.
+- **Debajo, composiciones distintas:** presentación editorial con etiqueta; «Antes de nada» como lista con titulares en cursiva; la casa con dos fotos superpuestas; sección partida foto/verde profundo para qué tratamos; programa en lista con foto vertical; pasos de inicio como línea de tiempo; familias en sección partida inversa; pie en marfil.
+- **Páginas interiores:** mismas estructura y textos, con la nueva tipografía, números en cursiva y líneas finas.
 
 ## 3. Sistema básico
 
-**Color**
 | Uso | Nombre | Valor |
 |---|---|---|
-| Botones, enlaces, acentos | Azul mar | `#1D4E6E` |
-| Bloque del programa, pie | Azul noche | `#112C3B` |
-| Bloques de apoyo | Cielo | `#E8EFF3` |
-| Fondo | Blanco | `#FFFFFF` |
-| Texto | Tinta | `#14212B` |
-| Texto secundario | Gris azulado | `#4A5A66` |
+| Fondo dominante | Blanco | `#FFFFFF` |
+| Fondo secundario | Marfil | `#F5F3EC` |
+| Detalles, líneas, puntos | Verde turquesa | `#79AAA4` |
+| Detalles y números | Verde salvia | `#879477` |
+| Texto, botones, secciones oscuras | Verde profundo | `#244642` |
+| Gris cálido | Gris cálido | `#777A73` (texto secundario en `#5C6059` para cumplir contraste) |
 
-Sin degradados. La capa oscura sobre las fotos es un color plano.
+**Tipografía:** Cormorant Garamond para titulares y DM Sans para texto, navegación y botones (autoalojadas). Botones con esquinas de 2 px, sin sombras ni degradados.
 
-**Tipografía**: Figtree en todo. Titulares en peso 700 y minúsculas, con tamaños moderados (h1 de 2,1 a 3,4 rem). Texto a 17 px, interlineado 1,7 y líneas de menos de 40 rem.
-
-**Botones**: principal en azul con texto blanco (48 px de alto, esquinas de 4 px). En la portada y en bloques oscuros se invierte a blanco. La acción secundaria es un enlace subrayado.
-
-**Bloques y tarjetas**: no se usan tarjetas con sombra ni iconos. La estructura la dan columnas separadas por líneas finas y fondos que alternan por sección.
-
-**Espacio**: 3,5 a 6,5 rem entre secciones. Las únicas animaciones son las de la portada (aparición del texto, zoom lento de la foto y fundido entre mensajes).
+**Movimiento:** transiciones suaves, subrayados en hover y aparición sutil al hacer scroll. Se desactiva con «reducir movimiento».
 
 ## 4. Qué se ha tomado de la referencia de Despierta
 
@@ -64,7 +57,7 @@ No he podido leer suspirosrehab.com: el acceso a ese dominio está bloqueado des
 3. [PENDIENTE: dominio oficial] y titularidad de Netlify, Search Console y Analytics.
 4. [PENDIENTE: datos de la titular para el Aviso legal y la Política de privacidad: nombre o razón social, NIF, domicilio y correo].
 5. [PENDIENTE: identificador de Google Analytics 4], si se quiere medir visitas.
-6. [PENDIENTE: confirmar la nueva paleta azul y la tipografía, que sustituyen al verde anterior].
+6. [PENDIENTE: confirmar la paleta (verde turquesa, salvia y profundo con marfil) y la tipografía].
 
 **Textos que dependen de decisiones del centro**
 7. [PENDIENTE: confirmar si el personal está presente 24 horas]. No se menciona.

@@ -2,7 +2,6 @@ title: Suspiros Rehab | Recuperación de adicciones en Mallorca
 description: Centro residencial en Mallorca para recuperarte de una adicción al alcohol u otras drogas. Acompañamiento individual, apoyo entre iguales y rutina estructurada. Apertura prevista en verano de 2027.
 path: /
 file: index.html
-inicio: true
 ---
 <section class="hero" aria-roledescription="carrusel" aria-label="Mensajes principales">
   <div class="slides">
@@ -48,8 +47,9 @@ inicio: true
 </section>
 
 <section class="seccion" aria-labelledby="que-es">
-  <div class="caja">
-    <div class="intro rev">
+  <div class="caja intro-ed">
+    <p class="etiqueta rev">El centro</p>
+    <div class="rev">
       <h2 id="que-es">Un centro residencial en Mallorca para recuperarte del alcohol y de otras drogas.</h2>
       <p class="entradilla m-m">Acompañamiento individual, apoyo entre iguales y una rutina que te sostiene.</p>
     </div>
@@ -58,38 +58,45 @@ inicio: true
 
 <section class="seccion fondo-cielo" aria-labelledby="antes">
   <div class="caja">
-    <h2 id="antes" class="rev">Antes de nada</h2>
-    <div class="tres tres-grandes">
-      <div class="rev"><h3>No es tu culpa</h3><p>No es cuestión de voluntad ni de carácter.</p></div>
-      <div class="rev"><h3>Pedir ayuda no es debilidad</h3><p>Es un paso difícil, y nadie te juzgará por darlo.</p></div>
-      <div class="rev"><h3>No hay un único camino</h3><p>Terapia individual, grupos, apoyo entre iguales y 12 pasos.</p></div>
+    <p class="etiqueta rev">Antes de nada</p>
+    <h2 id="antes" class="solo-lector">Antes de nada</h2>
+    <div class="antes">
+      <div class="antes-fila rev"><h3>No es tu culpa</h3><p>No es cuestión de voluntad ni de carácter.</p></div>
+      <div class="antes-fila rev"><h3>Pedir ayuda no es debilidad</h3><p>Es un paso difícil, y nadie te juzgará por darlo.</p></div>
+      <div class="antes-fila rev"><h3>No hay un único camino</h3><p>Terapia individual, grupos, apoyo entre iguales y 12 pasos.</p></div>
     </div>
   </div>
 </section>
 
-<section class="banda" aria-labelledby="casa">
-  <div class="banda-foto">{{img name="patio" alt="Fachada color arena de la casa al fondo de un patio empedrado, con jacarandás en flor y dos tumbonas de piedra en primer plano." sizes="100vw"}}</div>
-  <div class="banda-texto rev">
-    <h2 id="casa">Una casa para el día a día</h2>
-    <p>Patio con árboles, terraza al sol y una cocina para compartir.</p>
-    <p class="m-m"><a class="boton" href="/la-casa/">Ver la casa</a></p>
+<section class="seccion" aria-labelledby="casa">
+  <div class="caja casa-ed">
+    <div class="casa-txt rev">
+      <p class="etiqueta">La casa</p>
+      <h2 id="casa">Una casa para el día a día</h2>
+      <p class="m-s">Patio con árboles, terraza al sol y una cocina para compartir.</p>
+      <p class="m-m"><a class="enlace" href="/la-casa/">Ver la casa</a></p>
+    </div>
+    <figure class="casa-a rev">{{img name="patio" alt="Fachada color arena de la casa al fondo de un patio empedrado, con jacarandás en flor y dos tumbonas de piedra en primer plano." sizes="(min-width: 60rem) 64vw, 100vw"}}</figure>
+    <figure class="casa-b rev">{{img name="terraza" alt="Terraza de baldosas de barro con sofás blancos de exterior, macetas grandes y bambú; al fondo, edificios vecinos y un cielo azul." sizes="(min-width: 60rem) 36vw, 70vw"}}</figure>
   </div>
 </section>
 
-<section class="seccion" aria-labelledby="tratamos">
-  <div class="caja">
-    <h2 id="tratamos" class="rev">Qué adicciones abordará el centro</h2>
-    <div class="bloques">
-      <a class="bloque rev" href="/que-tratamos/#alcohol"><span><h3>Alcohol</h3><p>Una casa sin alcohol, con horarios y comidas compartidas.</p></span><span class="bloque-mas">Leer más</span></a>
-      <a class="bloque bloque-b rev" href="/que-tratamos/#drogas"><span><h3>Otras drogas</h3><p>Situaciones de riesgo, ansia y emociones difíciles.</p></span><span class="bloque-mas">Leer más</span></a>
+<section class="partido" aria-labelledby="tratamos">
+  <div class="partido-foto">{{img name="arboles" alt="Patio de tierra con macetas y árboles frondosos, una escalera metálica a la derecha y tumbonas de piedra al fondo." sizes="(min-width: 60rem) 50vw, 100vw"}}</div>
+  <div class="partido-texto rev">
+    <p class="etiqueta">Qué tratamos</p>
+    <h2 id="tratamos">Qué adicciones abordará el centro</h2>
+    <div class="dos-temas">
+      <div><h3>Alcohol</h3><p>Una casa sin alcohol, con horarios y comidas compartidas.</p><a class="enlace" href="/que-tratamos/#alcohol">Leer más</a></div>
+      <div><h3>Otras drogas</h3><p>Situaciones de riesgo, ansia y emociones difíciles.</p><a class="enlace" href="/que-tratamos/#drogas">Leer más</a></div>
     </div>
   </div>
 </section>
 
-<section class="seccion fondo-oscuro" aria-labelledby="programa">
+<section class="seccion fondo-cielo" aria-labelledby="programa">
   <div class="caja programa">
-    <div class="programa-foto rev">{{img name="cocina" alt="Cocina abovedada con techo de piedra iluminado, encimeras oscuras, muebles azules y suelo de madera, con una ventana al fondo." sizes="(min-width: 60rem) 40vw, 100vw"}}</div>
     <div>
+      <p class="etiqueta rev">El programa</p>
       <h2 id="programa" class="rev">Cómo será el programa</h2>
       <ul class="filas">
         <li class="rev"><a href="/el-programa/#plan"><span><strong>Un plan a tu medida</strong>Una valoración y un profesional de referencia.</span></a></li>
@@ -98,11 +105,13 @@ inicio: true
         <li class="rev"><a href="/el-programa/#vuelta"><span><strong>La vuelta a casa</strong>Hábitos y prevención de recaídas.</span></a></li>
       </ul>
     </div>
+    <figure class="programa-foto rev">{{img name="cocina" alt="Cocina abovedada con techo de piedra iluminado, encimeras oscuras, muebles azules y suelo de madera, con una ventana al fondo." sizes="(min-width: 60rem) 40vw, 100vw"}}<figcaption class="leyenda">La cocina</figcaption></figure>
   </div>
 </section>
 
-<section class="seccion fondo-cielo" aria-labelledby="empieza">
+<section class="seccion" aria-labelledby="empieza">
   <div class="caja">
+    <p class="etiqueta rev">El primer paso</p>
     <h2 id="empieza" class="rev">Así empieza</h2>
     <ol class="flujo rev">
       <li>Una conversación</li>
@@ -114,11 +123,12 @@ inicio: true
   </div>
 </section>
 
-<section class="banda banda-familias" aria-labelledby="familias">
-  <div class="banda-foto">{{img name="arboles" alt="Patio de tierra con macetas y árboles frondosos, una escalera metálica a la derecha y tumbonas de piedra al fondo." sizes="100vw"}}</div>
-  <div class="banda-texto rev">
+<section class="partido partido-inverso" aria-labelledby="familias">
+  <div class="partido-texto rev">
+    <p class="etiqueta">Para familias</p>
     <h2 id="familias">Si te preocupa alguien cercano</h2>
-    <p>Preguntar ya es un primer paso. No hace falta tener las respuestas.</p>
-    <p class="m-m"><a class="boton" href="/para-familias/">Información para familias</a></p>
+    <p class="m-s">Preguntar ya es un primer paso. No hace falta tener las respuestas.</p>
+    <p class="m-m"><a class="boton boton-claro" href="/para-familias/">Información para familias</a></p>
   </div>
+  <div class="partido-foto">{{img name="mesa" alt="Mesa blanca con sillas en un rincón del patio, bajo árboles de hojas finas, con la casa al fondo." sizes="(min-width: 60rem) 50vw, 100vw"}}</div>
 </section>
