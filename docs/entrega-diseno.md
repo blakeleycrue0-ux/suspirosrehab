@@ -46,7 +46,7 @@ Todos los pares de texto y fondo superan 6:1 de contraste.
 
 **Botones**: uno principal (verde con texto cal, 48 px de alto, esquinas de 4 px) y un enlace subrayado como acción secundaria. En bloques verdes se invierten.
 
-**Bloques**: sin tarjetas con sombra ni iconos. La estructura la dan filas separadas por líneas finas, columnas y fondos de color que alternan por sección.
+**Bloques y tarjetas**: no se usan tarjetas con sombra ni iconos. La estructura la dan filas separadas por líneas finas, columnas y fondos de color que alternan por sección.
 
 **Espacio**: 3,5 a 6,5 rem entre secciones, según la pantalla. Margen lateral de 1,25 a 3 rem. Sin animaciones salvo la apertura del menú.
 
@@ -66,20 +66,23 @@ No adoptado, a propósito:
 
 ## 5. Textos y datos a confirmar antes de publicar
 
-**Datos que faltan (la web los necesita)**
-1. Logo original en vector. Hoy se muestra solo «Suspiros Rehab» en texto y un favicon verde liso provisional.
-2. Canal de contacto oficial (teléfono o correo con dominio propio). Sin él no hay botón de contacto. Cuando exista, irá como único botón principal fijo en la cabecera.
-3. Dominio oficial y titularidad de los servicios (Netlify, Search Console, Analytics).
-4. Datos de la titular para el Aviso legal y la Política de privacidad: nombre o razón social, NIF, domicilio y correo.
-5. Identificador de Google Analytics 4, si se quiere medir visitas.
+No he podido leer suspirosrehab.com: el acceso a ese dominio está bloqueado desde el entorno de trabajo. Por eso el diseño parte de la web construida en este repositorio y de los documentos del centro, y estos puntos quedan abiertos.
+
+**Datos que faltan**
+1. [PENDIENTE: logo original en vector]. Hoy se muestra «Suspiros Rehab» en texto y un favicon verde liso provisional.
+2. [PENDIENTE: canal de contacto oficial (teléfono o correo con dominio propio)]. Sin él no hay botón de contacto; cuando exista irá como único botón principal fijo en la cabecera.
+3. [PENDIENTE: dominio oficial] y titularidad de Netlify, Search Console y Analytics.
+4. [PENDIENTE: datos de la titular para el Aviso legal y la Política de privacidad: nombre o razón social, NIF, domicilio y correo].
+5. [PENDIENTE: identificador de Google Analytics 4], si se quiere medir visitas.
+6. [PENDIENTE: tratamiento (tú o usted) y colores y tipografía de la web actual, para contrastarlos con los de esta]. Hoy la web usa un tono cercano, con «tú» en las llamadas a la acción y a las familias.
 
 **Textos que dependen de decisiones del centro**
-6. Personal 24 horas: no se menciona. Solo se publicará si la titular lo confirma como compromiso.
-7. Colaboraciones clínicas: la web dice que son una intención y que se concretarán antes de la apertura. Revisar si se puede decir algo más.
-8. Visitas, llamadas y móvil: están explicados de forma general. Confirmar si se quiere dar plazos.
-9. Acreditación o licencia: no se menciona ninguna. No añadir hasta confirmarla.
-10. Rutina diaria (horas de la página El programa), actividades de fin de semana (paseos, barbacoa, playa y paseos a caballo) y mención de la Oración de la Serenidad: confirmar que reflejan lo previsto.
-11. Frase «una casa sin alcohol»: confirmar la norma.
-12. Fotos: confirmar que el centro tiene derecho a publicarlas.
+7. [PENDIENTE: confirmar si el personal está presente 24 horas]. No se menciona.
+8. [PENDIENTE: concretar las colaboraciones clínicas]. La web dice que son una intención y que se concretarán antes de la apertura.
+9. [PENDIENTE: confirmar si se quieren dar plazos para visitas, llamadas y móvil]. Hoy están de forma general.
+10. [PENDIENTE: acreditación o licencia]. No se menciona ninguna.
+11. [PENDIENTE: confirmar la rutina diaria (horas), las actividades de fin de semana y la mención de la Oración de la Serenidad].
+12. [PENDIENTE: confirmar la frase «una casa sin alcohol»].
+13. [PENDIENTE: confirmar que el centro puede publicar las fotos].
 
-**Fuera de esta fase**: testimonios y blog (no se incluyen), formulario de contacto (si se añade, sin datos de salud ni de consumo).
+**Fuera de esta fase**: formulario, mapa, dirección, nombres de personal, testimonios y blog.
