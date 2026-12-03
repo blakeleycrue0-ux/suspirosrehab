@@ -1,19 +1,39 @@
 // Menú móvil y, solo si hay identificador de Analytics, aviso de consentimiento.
 (function () {
+  var cab = document.querySelector('.cabecera');
   var boton = document.querySelector('.menu-boton');
   var nav = document.getElementById('nav-principal');
+  var cuerpo = document.body;
+  var abrir = function (v) {
+    if (!boton || !nav) return;
+    nav.classList.toggle('abierto', v);
+    cuerpo.classList.toggle('menu-abierto', v);
+    if (cab) cab.classList.toggle('cab-menu', v);
+    boton.setAttribute('aria-expanded', String(v));
+    var t = boton.querySelector('.menu-texto');
+    if (t) t.textContent = v ? 'Cerrar' : 'Menú';
+  };
   if (boton && nav) {
-    boton.addEventListener('click', function () {
-      var abierto = nav.classList.toggle('abierto');
-      boton.setAttribute('aria-expanded', String(abierto));
-    });
+    boton.addEventListener('click', function () { abrir(!nav.classList.contains('abierto')); });
+    [].forEach.call(nav.querySelectorAll('a'), function (a) { a.addEventListener('click', function () { abrir(false); }); });
     document.addEventListener('keydown', function (e) {
-      if (e.key === 'Escape' && nav.classList.contains('abierto')) {
-        nav.classList.remove('abierto');
-        boton.setAttribute('aria-expanded', 'false');
-        boton.focus();
-      }
+      if (e.key === 'Escape' && nav.classList.contains('abierto')) { abrir(false); boton.focus(); }
     });
+  }
+  // Cabecera: transparente sobre la portada y sólida al bajar
+  var marcarScroll = function () { if (cab) cab.classList.toggle('cab-scroll', window.scrollY > 30); };
+  marcarScroll();
+  window.addEventListener('scroll', marcarScroll, { passive: true });
+
+  // Aparición de bloques al hacer scroll
+  var revs = [].slice.call(document.querySelectorAll('.rev'));
+  if ('IntersectionObserver' in window) {
+    var io = new IntersectionObserver(function (es) {
+      es.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add('visto'); io.unobserve(e.target); } });
+    }, { rootMargin: '0px 0px -8% 0px', threshold: 0.08 });
+    revs.forEach(function (r) { io.observe(r); });
+  } else {
+    revs.forEach(function (r) { r.classList.add('visto'); });
   }
 
   // Carrusel de mensajes de la portada: avanza solo, se puede pasar a mano y se puede pausar.
