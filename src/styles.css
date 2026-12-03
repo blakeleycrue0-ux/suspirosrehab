@@ -20,9 +20,9 @@ a{color:inherit}
 
 /* Cabecera */
 .cabecera{position:sticky;top:0;z-index:40;background:var(--blanco);box-shadow:0 1px 0 var(--linea);transition:background .35s ease,box-shadow .35s ease}
-.cabecera-in{max-width:var(--ancho);margin:0 auto;padding:.7rem var(--gutter);display:flex;align-items:center;gap:.6rem;min-height:4.75rem}
+.cabecera-in{max-width:var(--ancho);margin:0 auto;padding:.7rem var(--gutter);display:flex;align-items:center;gap:.6rem;min-height:6rem}
 .marca{display:inline-flex;align-items:center;gap:.7rem;text-decoration:none;min-height:44px;margin-right:auto}
-.marca-logo{width:2.5rem;height:2.5rem;object-fit:contain}
+.marca-logo{width:5.25rem;height:5.25rem;object-fit:cover;border-radius:50%;background:var(--blanco);box-shadow:0 2px 14px rgba(9,24,34,.25);margin-block:.15rem}
 .marca-nombre{font-size:1.3rem;font-weight:800;line-height:1.1;letter-spacing:-.03em;white-space:nowrap;color:var(--azul-oscuro);transition:color .35s ease}
 .cabecera-contacto{display:inline-flex;align-items:center;min-height:48px;padding:.5rem 1.4rem;background:var(--azul);color:var(--blanco);font-weight:600;text-decoration:none;border-radius:999px;border:1px solid var(--azul);transition:background .25s,color .25s,border-color .25s}
 .cabecera-contacto:hover{background:var(--azul-oscuro);border-color:var(--azul-oscuro)}
@@ -71,8 +71,8 @@ a{color:inherit}
 .cab-menu .menu-icono::before,.cab-menu .menu-icono::after{background:var(--azul-oscuro)}
 .cab-menu :focus-visible{outline-color:var(--blanco)}
 body.menu-abierto{overflow:hidden}
-@media (max-width:30rem){.marca-nombre{font-size:1.1rem}.cabecera-in{padding-inline:1rem;gap:.4rem}.cabecera-contacto{padding-inline:1rem}.menu-boton{padding-left:.5rem}.menu-texto{font-size:0}}
-@media (max-width:23rem){.marca-nombre{font-size:1rem}.marca-logo{width:2rem;height:2rem}.cabecera-contacto{padding-inline:.8rem}}
+@media (max-width:30rem){.marca-nombre{font-size:1.1rem}.cabecera-in{padding-inline:1rem;gap:.4rem}.cabecera-contacto{padding-inline:1rem}.menu-boton{width:48px;padding:0;justify-content:center;gap:0}.menu-texto{font-size:0}.marca-logo{width:4.25rem;height:4.25rem}}
+@media (max-width:23rem){.marca-nombre{font-size:1rem}.marca-logo{width:3.75rem;height:3.75rem}.cabecera-contacto{padding-inline:.8rem}}
 
 /* Estructura */
 .caja{max-width:var(--ancho);margin:0 auto;padding-inline:var(--gutter)}
@@ -238,25 +238,28 @@ h3{font-size:clamp(1.2rem,1.1rem + .5vw,1.5rem);line-height:1.25}
 .bloque-mas{font-weight:600}
 .bloque-mas::after{content:" →"}
 @media (min-width:48rem){.bloques{grid-template-columns:1fr 1fr;gap:1.25rem}.bloque{min-height:20rem}}
-.rejilla{display:grid;gap:1rem;margin-top:2rem}
-.celda{display:flex;flex-direction:column;gap:.5rem;min-height:12rem;padding:1.5rem;border:1px solid var(--linea-oscura);border-radius:.5rem;text-decoration:none;transition:background .3s,border-color .3s,transform .3s}
-.celda:hover{background:var(--azul);border-color:var(--azul);transform:translateY(-3px)}
-.celda-n{font-size:.95rem;font-weight:700;letter-spacing:.08em;color:var(--claro);margin-bottom:auto;padding-bottom:1.5rem}
-.celda h3{font-size:1.5rem;letter-spacing:-.02em}
-.celda p{color:var(--claro)}
-@media (min-width:36rem){.rejilla{grid-template-columns:1fr 1fr}}
-@media (min-width:64rem){.rejilla{grid-template-columns:repeat(4,1fr)}.celda{min-height:16rem}}
-.linea-pasos{list-style:none;padding:0;counter-reset:lp;display:grid;gap:0;margin-top:2rem}
-.linea-pasos li{counter-increment:lp;padding:1.5rem 0;border-top:2px solid var(--azul)}
-.linea-pasos li::before{content:counter(lp);display:block;font-size:clamp(2.4rem,2rem + 2vw,3.6rem);font-weight:800;line-height:1;color:var(--azul);letter-spacing:-.04em;margin-bottom:.8rem}
-.linea-pasos h3{font-size:1.3rem;margin-bottom:.3em}
-@media (min-width:52rem){.linea-pasos{grid-template-columns:repeat(4,1fr);gap:0 2rem}}
+.programa{display:grid;gap:2rem;align-items:center}
+.programa-foto img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:.5rem}
+.filas{list-style:none;padding:0;margin-top:1.5rem}
+.filas li{border-top:1px solid var(--linea-oscura)}
+.filas li:last-child{border-bottom:1px solid var(--linea-oscura)}
+.filas a{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:1.25rem 0;text-decoration:none;transition:padding .3s}
+.filas a::after{content:"→";font-size:1.5rem;flex:none;opacity:.6;transition:transform .3s,opacity .3s}
+.filas a:hover{padding-left:.6rem}
+.filas a:hover::after{transform:translateX(.3rem);opacity:1}
+.filas strong{display:block;font-size:clamp(1.3rem,1.1rem + .8vw,1.7rem);letter-spacing:-.02em;line-height:1.2}
+.filas span{color:var(--claro)}
+.filas strong{color:var(--blanco);margin-bottom:.15rem}
+@media (min-width:60rem){.programa{grid-template-columns:5fr 6fr;gap:clamp(3rem,6vw,5rem)}.programa-foto img{aspect-ratio:4/5}}
+.flujo{list-style:none;padding:0;display:flex;flex-direction:column;gap:.6rem;margin-top:1.75rem}
+.flujo li{background:var(--blanco);border:1px solid var(--linea);border-radius:999px;padding:.8rem 1.4rem;font-weight:600;font-size:1.1rem;align-self:flex-start}
+@media (min-width:52rem){.flujo{flex-direction:row;flex-wrap:wrap;align-items:center;gap:.6rem 2.2rem}.flujo li{position:relative}.flujo li:not(:last-child)::after{content:"→";position:absolute;right:-1.6rem;top:50%;transform:translateY(-52%);color:var(--azul);font-weight:700}}
 
 /* Aparición al hacer scroll */
 .js .rev{opacity:0;transform:translateY(1.6rem);transition:opacity .9s ease,transform .9s cubic-bezier(.2,.7,.2,1)}
 .js .rev.visto{opacity:1;transform:none}
-.js .tres-grandes>.rev:nth-child(2),.js .bloques>.rev:nth-child(2),.js .rejilla>.rev:nth-child(2),.js .linea-pasos>.rev:nth-child(2){transition-delay:.12s}
-.js .rejilla>.rev:nth-child(3),.js .linea-pasos>.rev:nth-child(3),.js .tres-grandes>.rev:nth-child(3){transition-delay:.24s}
-.js .rejilla>.rev:nth-child(4),.js .linea-pasos>.rev:nth-child(4){transition-delay:.36s}
+.js .tres-grandes>.rev:nth-child(2),.js .bloques>.rev:nth-child(2),.js .filas>.rev:nth-child(2){transition-delay:.1s}
+.js .filas>.rev:nth-child(3),.js .tres-grandes>.rev:nth-child(3){transition-delay:.2s}
+.js .filas>.rev:nth-child(4){transition-delay:.3s}
 @media (prefers-reduced-motion:reduce){.js .rev{opacity:1;transform:none}}
 @media (prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important;animation:none!important}}

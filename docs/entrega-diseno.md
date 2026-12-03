@@ -59,7 +59,7 @@ No adoptado: textos, imágenes, WhatsApp, formulario, teléfono, mayúsculas, ic
 No he podido leer suspirosrehab.com: el acceso a ese dominio está bloqueado desde el entorno de trabajo.
 
 **Datos que faltan**
-1. [PENDIENTE: logo original en vector]. Hoy se muestra «Suspiros Rehab» en texto y un favicon azul liso provisional.
+1. [PENDIENTE: logo original en vector]. Hoy se usa el logo en imagen (recortado en círculo) sin texto al lado.
 2. [PENDIENTE: canal de contacto oficial (teléfono o correo con dominio propio)]. El botón «Contacto» lleva a una página que explica la apertura prevista.
 3. [PENDIENTE: dominio oficial] y titularidad de Netlify, Search Console y Analytics.
 4. [PENDIENTE: datos de la titular para el Aviso legal y la Política de privacidad: nombre o razón social, NIF, domicilio y correo].

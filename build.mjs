@@ -78,7 +78,7 @@ function layout({ meta, body, logo }) {
   const ogImage = (SITE_URL || '') + '/img/compartir.jpg';
   const panel = [['inicio', '/', 'Inicio'], ...NAV, ['contacto', '/contacto/', 'Contacto']];
   const nav = panel.map(([id, href, label]) => `<li><a href="${href}"${meta.nav === id ? ' aria-current="page"' : ''}>${label}</a></li>`).join('');
-  const brand = `<a class="marca" href="/" aria-label="Suspiros Rehab, ir al inicio">${logo ? `<img class="marca-logo" src="${logo}" alt="" width="40" height="40">` : ''}<span class="marca-nombre">Suspiros Rehab</span></a>`;
+  const brand = `<a class="marca" href="/" aria-label="Suspiros Rehab, ir al inicio">${logo ? `<img class="marca-logo" src="${logo}" alt="Logotipo de Suspiros Rehab" width="72" height="72">` : '<span class="marca-nombre">Suspiros Rehab</span>'}</a>`;
   const footNav = NAV.map(([, href, label]) => `<li><a href="${href}">${label}</a></li>`).join('');
   const ga = GA_ID ? ` data-ga="${GA_ID}"` : '';
   return `<!doctype html>
@@ -102,7 +102,7 @@ ${url ? `<meta property="og:url" content="${url}">` : ''}
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="Patio con árboles y fachada de la casa de Suspiros Rehab en Mallorca">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+${logo ? `<link rel="icon" href="${logo}" type="image/webp">` : '<link rel="icon" href="/favicon.svg" type="image/svg+xml">'}
 <link rel="preload" href="/fonts/figtree.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/styles.css">
 <script src="/js-flag.js"></script>
