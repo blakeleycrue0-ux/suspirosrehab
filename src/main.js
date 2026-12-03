@@ -6,6 +6,7 @@
   var abrir = function (v) {
     if (!boton || !nav) return;
     nav.classList.toggle('abierto', v);
+    if (cab) cab.classList.toggle('menu-on', v);
     boton.setAttribute('aria-expanded', String(v));
   };
   if (boton && nav) {

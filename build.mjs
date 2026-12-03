@@ -107,14 +107,13 @@ ${logo ? `<link rel="icon" href="${logo}" type="image/webp">` : '<link rel="icon
 <link rel="stylesheet" href="/styles.css">
 <script src="/js-flag.js"></script>
 </head>
-<body>
+<body${meta.inicio === 'true' ? ' class="inicio"' : ''}>
 <a class="saltar" href="#contenido">Saltar al contenido</a>
 <header class="cabecera">
 <div class="cabecera-in">
 ${brand}
-<nav class="nav-principal" id="nav-principal" aria-label="Principal"><ul>${nav}</ul><div class="nav-extra"><a class="boton" href="/contacto/">Contacto</a><p class="nav-fecha">Apertura prevista para verano de 2027</p></div></nav>
-<a class="cabecera-contacto" href="/contacto/">Contacto</a>
-<button class="menu-boton" type="button" aria-expanded="false" aria-controls="nav-principal"><span class="menu-texto">Menú</span><span class="menu-icono" aria-hidden="true"></span></button>
+<button class="menu-boton" type="button" aria-expanded="false" aria-controls="nav-principal"><span class="menu-texto">Menú</span></button>
+<nav class="nav-principal" id="nav-principal" aria-label="Principal"><ul>${nav}<li><a class="cab-contacto" href="/contacto/"${meta.nav === 'contacto' ? ' aria-current="page"' : ''}>Contacto</a></li></ul><p class="nav-fecha">Apertura prevista para verano de 2027</p></nav>
 </div>
 </header>
 <main id="contenido">
@@ -123,12 +122,12 @@ ${body}
 <footer class="pie">
 <div class="pie-in">
 <div class="pie-marca">
-${logo ? `<img class="pie-logo" src="${logo}" alt="Logotipo de Suspiros Rehab" width="120" height="120" loading="lazy" decoding="async">` : '<p class="pie-nombre">Suspiros Rehab</p>'}
+<p class="pie-nombre">Suspiros Rehab</p>
 <p>Centro residencial de recuperación de adicciones en Mallorca.</p>
 <p class="fecha">Apertura prevista para verano de 2027</p>
 </div>
-<nav aria-label="Secciones"><p class="pie-titulo">Secciones</p><ul>${footNav}</ul></nav>
-<div><p class="pie-titulo">Información</p><ul class="pie-legal"><li><a href="/contacto/">Contacto</a></li><li><a href="/privacidad/">Privacidad y cookies</a></li>${GA_ID ? '<li><button type="button" class="enlace-boton" data-cookies>Cambiar preferencia de cookies</button></li>' : ''}</ul></div>
+<nav aria-label="Secciones"><ul>${footNav}</ul></nav>
+<ul class="pie-legal"><li><a href="/contacto/">Contacto</a></li><li><a href="/privacidad/">Privacidad y cookies</a></li>${GA_ID ? '<li><button type="button" class="enlace-boton" data-cookies>Cambiar preferencia de cookies</button></li>' : ''}</ul>
 </div>
 </footer>
 <script src="/main.js" defer${ga}></script>
