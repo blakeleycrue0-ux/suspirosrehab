@@ -1,88 +1,80 @@
 # Suspiros Rehab: entrega de diseño
 
-Este documento resume la web tal como está construida y qué falta confirmar. Sirve para revisar con el equipo antes de publicar. No contiene datos internos del centro.
+Resumen de la web tal como está construida y de lo que falta confirmar. No contiene datos internos del centro.
 
 ## 1. Mapa de la web
 
 ```
-Inicio (/)
-├── Qué tratamos (/que-tratamos/)      alcohol · otras drogas · papel del apoyo médico
-├── El programa (/el-programa/)        plan individual · un día · 12 pasos · vuelta a casa
-│     └── Proceso de ingreso           pasos numerados dentro de #plan
-├── Para familias (/para-familias/)    primera consulta · valoración · seguridad · estancia
-├── La casa (/la-casa/)                fotos reales y cómo se vive en ellas
+Inicio (/)                         portada con 5 mensajes · antes de nada · qué tratamos · programa · así empieza · familias · la casa
+├── Qué tratamos (/que-tratamos/)
+├── El programa (/el-programa/)    plan individual (proceso en pasos) · un día · 12 pasos · vuelta a casa
+├── Para familias (/para-familias/)
+├── La casa (/la-casa/)
+├── Contacto (/contacto/)          botón de la cabecera; hoy explica la apertura prevista
 ├── Privacidad y cookies (/privacidad/)
 └── 404 útil
 ```
 
-Pendiente de añadir cuando haya datos: Aviso legal (`/aviso-legal/`) y Contacto.
+Pendiente: Aviso legal (`/aviso-legal/`).
 
 ## 2. Diseño de portada y de tratamientos
 
-Capturas de la web actual, en `docs/diseno/`:
+Capturas en `docs/diseno/`: `portada-escritorio.jpg`, `portada-movil.jpg`, `tratamientos-escritorio.jpg`, `tratamientos-movil.jpg`.
 
-| Pantalla | Escritorio | Móvil |
-|---|---|---|
-| Portada | `portada-escritorio.jpg` | `portada-movil.jpg` |
-| Tratamientos (Qué tratamos) | `tratamientos-escritorio.jpg` | `tratamientos-movil.jpg` |
-
-Orden de la portada: nombre, titular, apertura prevista, introducción y dos acciones; después qué tratamos, programa, cómo empieza, familias y la casa.
+- **Cabecera:** logo y nombre a la izquierda, menú y botón «Contacto» a la derecha. En móvil, nombre, «Contacto» y «Menú».
+- **Portada:** cinco mensajes a pantalla completa, cada uno con su fotografía, centrados y con animación de aparición (título y frase entran en secuencia y la foto se acerca despacio). Avanzan solos cada 8 segundos y se pasan a mano (deslizando en móvil; flechas del teclado o flechas discretas en ordenador). Sin botones, sin puntos y sin barra de controles. Con «reducir movimiento» activado no hay animación ni avance automático. «Apertura prevista para verano de 2027» queda fija abajo.
+- **Mensajes:** «Recuperación de adicciones en Mallorca», «No es tu culpa», «Pedir ayuda es un primer paso», «No tienes que poder solo» y «Un plan hecho a tu medida».
+- **Debajo:** la información empieza justo después: qué es el centro, «Antes de nada» (no es tu culpa, pedir ayuda no es debilidad, no hay un único camino), qué tratamos, programa, así empieza, familias y la casa.
 
 ## 3. Sistema básico
 
 **Color**
 | Uso | Nombre | Valor |
 |---|---|---|
-| Principal, cabecera, botones, bloques destacados | Verde persiana | `#304C38` |
-| Bloques de apoyo | Verde oliva suave | `#DFE6D2` |
-| Fondo | Blanco cal | `#FAFAF6` |
-| Texto | Casi negro | `#19271D` |
-| Texto secundario | Gris verdoso | `#43544A` |
-| Líneas | Oliva claro | `#BCC8AE` |
+| Botones, enlaces, acentos | Azul mar | `#1D4E6E` |
+| Bloque del programa, pie | Azul noche | `#112C3B` |
+| Bloques de apoyo | Cielo | `#E8EFF3` |
+| Fondo | Blanco | `#FFFFFF` |
+| Texto | Tinta | `#14212B` |
+| Texto secundario | Gris azulado | `#4A5A66` |
 
-Todos los pares de texto y fondo superan 6:1 de contraste.
+Sin degradados. La capa oscura sobre las fotos es un color plano.
 
-**Tipografía**: titulares en Newsreader, peso 400, de 2,1 a 3,4 rem en h1. Texto en Figtree a 17 px con interlineado 1,7 y líneas de menos de 40 rem. Cursiva solo para la fecha de apertura y los pies de foto.
+**Tipografía**: Figtree en todo. Titulares en peso 700 y minúsculas, con tamaños moderados (h1 de 2,1 a 3,4 rem). Texto a 17 px, interlineado 1,7 y líneas de menos de 40 rem.
 
-**Botones**: uno principal (verde con texto cal, 48 px de alto, esquinas de 4 px) y un enlace subrayado como acción secundaria. En bloques verdes se invierten.
+**Botones**: principal en azul con texto blanco (48 px de alto, esquinas de 4 px). En la portada y en bloques oscuros se invierte a blanco. La acción secundaria es un enlace subrayado.
 
-**Bloques y tarjetas**: no se usan tarjetas con sombra ni iconos. La estructura la dan filas separadas por líneas finas, columnas y fondos de color que alternan por sección.
+**Bloques y tarjetas**: no se usan tarjetas con sombra ni iconos. La estructura la dan columnas separadas por líneas finas y fondos que alternan por sección.
 
-**Espacio**: 3,5 a 6,5 rem entre secciones, según la pantalla. Margen lateral de 1,25 a 3 rem. Sin animaciones salvo la apertura del menú.
+**Espacio**: 3,5 a 6,5 rem entre secciones. Las únicas animaciones son las de la portada (aparición del texto, zoom lento de la foto y fundido entre mensajes).
 
 ## 4. Qué se ha tomado de la referencia de Despierta
 
-Adoptado como estilo:
-- Estructura clara por secciones y bloques de color.
-- Mensajes cortos y directos al principio de cada bloque.
-- Preguntas cortas como títulos («¿Cómo se prepara mi plan?»).
+Adoptado como estilo: mensajes cortos a pantalla completa que avanzan solos y a mano, información que empieza justo debajo de la portada, contacto arriba, bloques de color por sección.
 
-No adoptado, a propósito:
-- Carrusel de portada, títulos en mayúsculas y barra con degradado: chocan con la identidad verde y con la lectura tranquila.
-- Iconos lineales en cada bloque: el encargo pedía evitar iconos genéricos.
-- Botón flotante de WhatsApp, formulario y teléfono: no hay canales confirmados.
-- Mensajes del tipo «solo los más valientes piden ayuda» o «hay salida»: sin promesas ni presión.
-- Textos e imágenes: no se ha copiado nada de la web ni de sus fotos.
+No adoptado: textos, imágenes, WhatsApp, formulario, teléfono, mayúsculas, iconos y frases como «Hay salida». No hay material de terceros en el repositorio.
 
 ## 5. Textos y datos a confirmar antes de publicar
 
-No he podido leer suspirosrehab.com: el acceso a ese dominio está bloqueado desde el entorno de trabajo. Por eso el diseño parte de la web construida en este repositorio y de los documentos del centro, y estos puntos quedan abiertos.
+No he podido leer suspirosrehab.com: el acceso a ese dominio está bloqueado desde el entorno de trabajo.
 
 **Datos que faltan**
-1. [PENDIENTE: logo original en vector]. Hoy se muestra «Suspiros Rehab» en texto y un favicon verde liso provisional.
-2. [PENDIENTE: canal de contacto oficial (teléfono o correo con dominio propio)]. Sin él no hay botón de contacto; cuando exista irá como único botón principal fijo en la cabecera.
+1. [PENDIENTE: logo original en vector]. Hoy se muestra «Suspiros Rehab» en texto y un favicon azul liso provisional.
+2. [PENDIENTE: canal de contacto oficial (teléfono o correo con dominio propio)]. El botón «Contacto» lleva a una página que explica la apertura prevista.
 3. [PENDIENTE: dominio oficial] y titularidad de Netlify, Search Console y Analytics.
 4. [PENDIENTE: datos de la titular para el Aviso legal y la Política de privacidad: nombre o razón social, NIF, domicilio y correo].
 5. [PENDIENTE: identificador de Google Analytics 4], si se quiere medir visitas.
-6. [PENDIENTE: tratamiento (tú o usted) y colores y tipografía de la web actual, para contrastarlos con los de esta]. Hoy la web usa un tono cercano, con «tú» en las llamadas a la acción y a las familias.
+6. [PENDIENTE: confirmar la nueva paleta azul y la tipografía, que sustituyen al verde anterior].
 
 **Textos que dependen de decisiones del centro**
 7. [PENDIENTE: confirmar si el personal está presente 24 horas]. No se menciona.
-8. [PENDIENTE: concretar las colaboraciones clínicas]. La web dice que son una intención y que se concretarán antes de la apertura.
-9. [PENDIENTE: confirmar si se quieren dar plazos para visitas, llamadas y móvil]. Hoy están de forma general.
+8. [PENDIENTE: concretar las colaboraciones clínicas]. La web dice que son una intención.
+9. [PENDIENTE: confirmar si se quieren dar plazos para visitas, llamadas y móvil].
 10. [PENDIENTE: acreditación o licencia]. No se menciona ninguna.
 11. [PENDIENTE: confirmar la rutina diaria (horas), las actividades de fin de semana y la mención de la Oración de la Serenidad].
 12. [PENDIENTE: confirmar la frase «una casa sin alcohol»].
-13. [PENDIENTE: confirmar que el centro puede publicar las fotos].
+13. [PENDIENTE: confirmar los mensajes «No es tu culpa» y «No es una cuestión de voluntad ni de carácter» con el equipo clínico].
+14. [PENDIENTE: confirmar que el centro puede publicar las fotos de la casa].
+15. [PENDIENTE: guardar enlace de origen y licencia de cada foto de Pexels de la portada (grupo, campo, atardecer, manos, salto); las aportó el cliente con licencia]. «No tienes que poder solo» es un texto nuevo: [PENDIENTE: confirmar con el equipo].
 
 **Fuera de esta fase**: formulario, mapa, dirección, nombres de personal, testimonios y blog.

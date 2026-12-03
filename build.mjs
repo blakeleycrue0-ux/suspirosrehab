@@ -89,7 +89,7 @@ function layout({ meta, body, logo }) {
 <meta name="description" content="${esc(meta.description)}">
 ${noindex ? '<meta name="robots" content="noindex, nofollow">' : ''}
 ${url ? `<link rel="canonical" href="${url}">` : ''}
-<meta name="theme-color" content="#304C38">
+<meta name="theme-color" content="#FFFFFF">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="es_ES">
 <meta property="og:site_name" content="Suspiros Rehab">
@@ -102,7 +102,6 @@ ${url ? `<meta property="og:url" content="${url}">` : ''}
 <meta property="og:image:alt" content="Patio con árboles y fachada de la casa de Suspiros Rehab en Mallorca">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
-<link rel="preload" href="/fonts/newsreader.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/fonts/figtree.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/styles.css">
 <script src="/js-flag.js"></script>
@@ -112,6 +111,7 @@ ${url ? `<meta property="og:url" content="${url}">` : ''}
 <header class="cabecera">
 <div class="cabecera-in">
 ${brand}
+<a class="cabecera-contacto" href="/contacto/">Contacto</a>
 <button class="menu-boton" type="button" aria-expanded="false" aria-controls="nav-principal">Menú</button>
 <nav class="nav-principal" id="nav-principal" aria-label="Principal"><ul>${nav}</ul></nav>
 </div>
@@ -127,7 +127,7 @@ ${body}
 <p class="fecha">Apertura prevista para verano de 2027</p>
 </div>
 <nav aria-label="Secciones"><ul>${footNav}</ul></nav>
-<ul class="pie-legal"><li><a href="/privacidad/">Privacidad y cookies</a></li>${GA_ID ? '<li><button type="button" class="enlace-boton" data-cookies>Cambiar preferencia de cookies</button></li>' : ''}</ul>
+<ul class="pie-legal"><li><a href="/contacto/">Contacto</a></li><li><a href="/privacidad/">Privacidad y cookies</a></li>${GA_ID ? '<li><button type="button" class="enlace-boton" data-cookies>Cambiar preferencia de cookies</button></li>' : ''}</ul>
 </div>
 </footer>
 <script src="/main.js" defer${ga}></script>
@@ -143,8 +143,6 @@ async function main() {
 
   // Tipografías autoalojadas (sin peticiones a Google Fonts)
   const nm = path.join(ROOT, 'node_modules/@fontsource-variable');
-  await fs.copyFile(path.join(nm, 'newsreader/files/newsreader-latin-wght-normal.woff2'), path.join(DIST, 'fonts/newsreader.woff2'));
-  await fs.copyFile(path.join(nm, 'newsreader/files/newsreader-latin-wght-italic.woff2'), path.join(DIST, 'fonts/newsreader-italic.woff2'));
   await fs.copyFile(path.join(nm, 'figtree/files/figtree-latin-wght-normal.woff2'), path.join(DIST, 'fonts/figtree.woff2'));
   for (const f of ['styles.css', 'main.js', 'js-flag.js', 'favicon.svg']) await fs.copyFile(path.join(SRC, f), path.join(DIST, f));
 
